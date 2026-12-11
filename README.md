@@ -3,6 +3,7 @@
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234800-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4800)
+[![Verify Lean 4](https://github.com/sntntHb/positive-density-lt-disproof-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/positive-density-lt-disproof-lean4/actions/workflows/verify.yml)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) non-asymptotic disproof of **Section 4.11, line 1108** ("Are there similar inequalities for $\gamma < 1$?") from Rupert L. Frank, *The Lieb–Thirring inequalities: Recent results and open problems* (`arXiv:2007.09326v1`, `ARXM-30154`).
 

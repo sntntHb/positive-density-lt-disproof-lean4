@@ -1,0 +1,23 @@
+{
+  "title": "Disproof of Positive-Density Lieb–Thirring Inequalities for Small Exponents (arXiv:2007.09326v1)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) non-asymptotic disproof of Section 4.11, line 1108 (\"Are there similar inequalities for $\\gamma < 1$?\") from Rupert L. Frank, The Lieb–Thirring inequalities: Recent results and open problems (arXiv:2007.09326v1, ARXM-30154).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2007.09326",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

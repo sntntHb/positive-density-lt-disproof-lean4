@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Disproof of Positive-Density Lieb–Thirring Inequalities for Small Exponents (arXiv:2007.09326v1)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/positive-density-lt-disproof-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
